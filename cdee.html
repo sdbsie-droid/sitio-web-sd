@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Club de Embajadores | SD Propiedades</title>
+  <meta name="description" content="Club de Embajadores de SD Propiedades: recomendá a quien confía en vos.">
+  <link rel="icon" type="image/png" href="img/isotipo.png">
+  <meta name="theme-color" content="#000000">
+  <link rel="stylesheet" href="css/styles.css?v=23">
+  <style>
+    /* El Club es un micrositio aparte (club-embajadores/index.html, el link para compartir).
+       Acá se muestra dentro del sitio, debajo del menú de SD, y ocupa el resto de la pantalla. */
+    html, body { height: 100%; overflow: hidden; }
+    body { display: flex; flex-direction: column; }
+    .header { position: relative; flex: 0 0 auto; }
+    .club-marco { flex: 1 1 auto; width: 100%; border: 0; display: block; }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="contenedor">
+      <a href="index.html" class="logo" aria-label="SD Propiedades — Inicio">
+        <img class="logo__iso" src="img/isotipo.png" alt="" width="52" height="53">
+        <span class="logo__texto">PROPIEDADES</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="menu">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li class="submenu">
+            <a href="nosotros.html" aria-current="page">Nosotros ▾</a>
+            <ul>
+              <li><a href="nosotros.html">La empresa</a></li>
+              <li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li>
+              <li><a href="cdee.html">Club de Embajadores</a></li>
+            </ul>
+          </li>
+          <li class="submenu">
+            <a href="servicios.html">Servicios ▾</a>
+            <ul>
+              <li><a href="vender.html">Vender</a></li>
+              <li><a href="alquilar.html">Alquilar</a></li>
+              <li><a href="tasaciones.html">Tasaciones</a></li>
+              <li><a href="administracion.html">Administración</a></li>
+              <li><a href="terrenos.html">Terrenos</a></li>
+            </ul>
+          </li>
+          <li><a href="https://www.zonaprop.com.ar/inmobiliarias/sd-propiedades_17009407-inmuebles.html" target="_blank" rel="noopener">Propiedades</a></li>
+          <li><a href="index.html#contacto" class="btn btn--acento">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <iframe class="club-marco" src="club-embajadores/" title="Club de Embajadores"></iframe>
+
+  <script src="js/main.js?v=14"></script>
+</body>
+</html>

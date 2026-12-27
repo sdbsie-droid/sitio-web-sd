@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SD Propiedades | Inmobiliaria en CABA — Ventas, alquileres y tasaciones</title>
+  <meta name="description" content="SD Propiedades: inmobiliaria en Ciudad de Buenos Aires. Venta, alquiler, tasaciones en el día, administración de alquileres y terrenos. Matrícula CUCICBA 7828.">
+  <link rel="icon" type="image/png" href="img/isotipo.png">
+  <meta name="theme-color" content="#000000">
+  <!-- Al cambiar estilos o scripts, subir el número de ?v= para que los navegadores no usen la versión vieja -->
+  <link rel="stylesheet" href="css/styles.css?v=23">
+</head>
+<body>
+
+  <!-- ================= HEADER / MENÚ =================
+       En la home el menú va transparente sobre el video y se vuelve blanco al bajar (header--transparente). -->
+  <header class="header header--transparente">
+    <div class="contenedor">
+      <a href="index.html" class="logo" aria-label="SD Propiedades — Inicio">
+        <img class="logo__iso" src="img/isotipo.png" alt="" width="52" height="53">
+        <span class="logo__texto">PROPIEDADES</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="menu">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li class="submenu">
+            <a href="nosotros.html">Nosotros ▾</a>
+            <ul>
+              <li><a href="nosotros.html">La empresa</a></li>
+              <li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li>
+              <li><a href="cdee.html">Club de Embajadores</a></li>
+            </ul>
+          </li>
+          <li class="submenu">
+            <a href="servicios.html">Servicios ▾</a>
+            <ul>
+              <li><a href="vender.html">Vender</a></li>
+              <li><a href="alquilar.html">Alquilar</a></li>
+              <li><a href="tasaciones.html">Tasaciones</a></li>
+              <li><a href="administracion.html">Administración</a></li>
+              <li><a href="terrenos.html">Terrenos</a></li>
+            </ul>
+          </li>
+          <li><a href="https://www.zonaprop.com.ar/inmobiliarias/sd-propiedades_17009407-inmuebles.html" target="_blank" rel="noopener">Propiedades</a></li>
+          <li><a href="#contacto" class="btn btn--acento">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <!-- VIDEO DE FONDO: los videos van en img/hero-1.mp4, hero-2.mp4 y hero-3.mp4 (sin sonido, idealmente menos de 8 MB cada uno).
+         Opcional: una foto img/hero.jpg que se ve mientras carga el video y en celulares con ahorro de datos. -->
+    <section class="hero">
+      <!-- Tres videos que se pasan uno tras otro (hero-1, hero-2, hero-3, y vuelve a empezar) -->
+      <video class="hero__video activo" autoplay muted playsinline preload="auto" aria-hidden="true">
+        <source src="img/hero-1.mp4" type="video/mp4">
+      </video>
+      <video class="hero__video" muted playsinline preload="none" aria-hidden="true">
+        <source src="img/hero-2.mp4?v=2" type="video/mp4">
+      </video>
+      <video class="hero__video" muted playsinline preload="none" aria-hidden="true">
+        <source src="img/hero-3.mp4?v=3" type="video/mp4">
+      </video>
+      <div class="contenedor">
+        <div class="hero__contenido">
+          <h1>Para vender bien hay que <em>elegir bien</em>.</h1>
+          <p class="lead">30 años acompañando a propietarios, compradores e inversores con honestidad, transparencia y un trato personalizado.</p>
+        </div>
+        <div class="hero__opciones">
+          <div class="opcion">
+            <p>Quiero</p>
+            <a href="vender.html" class="btn btn--acento">Vender</a>
+          </div>
+          <span class="hero__divisor" aria-hidden="true"></span>
+          <div class="opcion">
+            <p>Quiero</p>
+            <a href="https://www.zonaprop.com.ar/inmobiliarias/sd-propiedades_17009407-inmuebles.html" target="_blank" rel="noopener" class="btn btn--acento">Comprar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INTRO ================= -->
+    <section class="seccion">
+      <div class="contenedor intro">
+        <div class="intro__texto revelar">
+          <span class="etiqueta">Bienvenido a SD Propiedades</span>
+          <h2>Inmobiliaria en CABA con la seriedad de un profesional matriculado</h2>
+          <p>Ya sea que quieras invertir en una nueva propiedad, vender la tuya o recibir asesoramiento, te acompañamos de principio a fin para que alcances tu objetivo con tranquilidad.</p>
+          <p>Creemos que <strong>la propiedad siempre es la mejor garantía de bienestar y capitalización</strong>, y por eso trabajamos cada operación con la misma premisa desde el primer día: honestidad y transparencia.</p>
+          <a href="nosotros.html" class="btn btn--marca">Conocé nuestra historia</a>
+        </div>
+        <div class="intro__foto revelar">
+          <img src="img/nosotros/sebastian.png" alt="Sebastián Dbsie, fundador de SD Propiedades" loading="lazy">
+          <div class="intro__sello">
+            <strong>Sebastián Dbsie</strong>
+            Martillero, Corredor y Tasador Público Nacional
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EQUIPO (franja de fotos) ================= -->
+    <!-- Las fotos se cargan desde js/equipo.js; los archivos van en img/equipo/ -->
+    <section class="equipo" aria-label="Nuestro equipo">
+      <div class="equipo__pista"></div>
+    </section>
+
+    <!-- ================= POR QUÉ ELEGIRNOS ================= -->
+    <section class="seccion seccion--suave">
+      <div class="contenedor">
+        <div class="encabezado revelar">
+          <span class="etiqueta">Todas las inmobiliarias no son iguales</span>
+          <h2>Por qué elegir SD Propiedades</h2>
+          <p>Un método claro para que tu operación salga bien, en tiempo y sin sorpresas.</p>
+        </div>
+        <div class="grilla grilla--4">
+          <article class="tarjeta revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
+            <h3>Precio justo desde el día uno</h3>
+            <p>Tasamos con análisis comparativo de mercado para publicar al valor correcto y vender más rápido.</p>
+          </article>
+          <article class="tarjeta revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Operaciones seguras</h3>
+            <p>Verificamos garantías, investigamos inquilinos y redactamos contratos que te protegen.</p>
+          </article>
+          <article class="tarjeta revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+            <h3>Te contamos todo</h3>
+            <p>Te informamos consultas, visitas y devoluciones de los interesados, para que siempre sepas cómo va tu propiedad.</p>
+          </article>
+          <article class="tarjeta revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+            <h3>Atención personalizada</h3>
+            <p>Trato directo con un profesional matriculado, de la primera visita a la escritura.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICIOS ================= -->
+    <section class="seccion" id="servicios">
+      <div class="contenedor">
+        <div class="encabezado revelar">
+          <span class="etiqueta">Servicios</span>
+          <h2>Todo lo que necesitás, en un solo lugar</h2>
+        </div>
+        <div class="grilla grilla--3">
+          <article class="tarjeta revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+            <h3>Ventas</h3>
+            <p>Gestionamos la venta de tu propiedad de principio a fin: tasación, publicación, visitas, negociación y escritura.</p>
+            <a href="vender.html" class="tarjeta__link">Quiero vender →</a>
+          </article>
+          <article class="tarjeta revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg></div>
+            <h3>Alquileres</h3>
+            <p>Buscamos y seleccionamos inquilinos, verificamos garantías y armamos contratos seguros.</p>
+            <a href="alquilar.html" class="tarjeta__link">Quiero alquilar →</a>
+          </article>
+          <article class="tarjeta revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div>
+            <h3>Tasaciones en el día</h3>
+            <p>Tasadores profesionales. Te explicamos el valor, la plusvalía, la normativa del nuevo Código y los pasos a seguir.</p>
+            <a href="tasaciones.html" class="tarjeta__link">Pedir tasación →</a>
+          </article>
+          <article class="tarjeta revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></svg></div>
+            <h3>Administración de alquileres</h3>
+            <p>Cobros y pagos, control del estado del inmueble y comunicación entre propietario e inquilino.</p>
+            <a href="administracion.html" class="tarjeta__link">Ver más →</a>
+          </article>
+          <article class="tarjeta revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20V9l5-3v14M10 20V4l9 4v12"/><path d="M14 11h2M14 15h2"/></svg></div>
+            <h3>Terrenos</h3>
+            <p>Desde 2006 vendemos terrenos y estamos en contacto con arquitectos, desarrolladores y constructoras de CABA.</p>
+            <a href="terrenos.html" class="tarjeta__link">Vender mi terreno →</a>
+          </article>
+          <article class="tarjeta revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+            <h3>Búsqueda a medida</h3>
+            <p>Contanos qué buscás y te avisamos cuando aparece la propiedad indicada, publicada o no.</p>
+            <a href="#contacto" class="tarjeta__link">Contame qué busco →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PLAN DE MARKETING ================= -->
+    <section class="seccion seccion--suave">
+      <div class="contenedor plan">
+        <div class="revelar">
+          <span class="etiqueta">Estrategia de venta</span>
+          <h2>Así trabajamos tu propiedad</h2>
+          <p style="color:var(--texto-suave)">Cada propiedad tiene un plan. No alcanza con publicar: hay que mostrarla bien y llegar a quien la está buscando.</p>
+          <a href="vender.html" class="btn btn--marca">Ver la estrategia completa</a>
+        </div>
+        <ul class="checklist revelar">
+          <li>Tasación con análisis comparativo de mercado</li>
+          <li>Fotos profesionales</li>
+          <li>Publicación en los principales portales</li>
+          <li>Video y recorrido de la propiedad</li>
+          <li>Difusión en redes sociales</li>
+          <li>Aviso a compradores de nuestra base</li>
+          <li>Filtro de interesados y visitas acompañadas</li>
+          <li>Seguimiento hasta la escritura</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIOS ================= -->
+    <!-- Las reseñas se cargan desde js/resenas.js (carrusel automático; se frena al pasar el mouse). -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="encabezado revelar">
+          <span class="etiqueta">Testimonios</span>
+          <h2>Clientes que ya confiaron en nosotros</h2>
+          <p>Opiniones reales de nuestro perfil de Google.</p>
+          <a class="rating" id="rating-google" target="_blank" rel="noopener">
+            <span class="estrellas">★★★★★</span>
+            <span id="rating-texto">[puntaje] de 5 · [N] opiniones en Google</span>
+          </a>
+        </div>
+      </div>
+      <div class="resenas" id="resenas" aria-label="Reseñas de Google">
+        <div class="resenas__pista"></div>
+      </div>
+    </section>
+
+    <!-- ================= PRENSA ================= -->
+    <!-- Las notas se cargan desde js/prensa.js; las imágenes van en img/prensa/ -->
+    <section class="seccion seccion--suave" id="prensa">
+      <div class="contenedor">
+        <div class="encabezado revelar">
+          <span class="etiqueta">En los medios</span>
+          <h2>Participaciones en medios periodísticos</h2>
+          <p>Notas, entrevistas y columnas sobre el mercado inmobiliario.</p>
+        </div>
+        <div class="prensa">
+          <button class="prensa__flecha prensa__flecha--izq" type="button" aria-label="Ver notas anteriores">‹</button>
+          <div class="prensa__pista" tabindex="0" aria-label="Notas de prensa"></div>
+          <button class="prensa__flecha prensa__flecha--der" type="button" aria-label="Ver más notas">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CREDENCIALES ================= -->
+    <section class="seccion seccion--oscura">
+      <div class="contenedor">
+        <div class="encabezado revelar">
+          <span class="etiqueta">Respaldo profesional</span>
+          <h2>Somos especialistas</h2>
+          <p>Trabajar con un corredor matriculado es la garantía de que tu operación se hace dentro de la ley.</p>
+        </div>
+        <div class="credenciales">
+          <div class="credencial revelar">
+            <strong>CUCICBA 7828</strong>
+            <p>Corredor inmobiliario matriculado en el Colegio Único de Corredores Inmobiliarios de la Ciudad de Buenos Aires.</p>
+          </div>
+          <div class="credencial revelar">
+            <strong>Tasador Público</strong>
+            <p>Martillero, Corredor y Tasador Público Nacional, egresado de la Cámara Inmobiliaria Argentina.</p>
+          </div>
+          <div class="credencial revelar">
+            <strong>Desde 1996</strong>
+            <p>Docente de Ética y Deontología profesional y ex director de la revista <em>Desarrollo Profesional Inmobiliario</em>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BANDA CTA ================= -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="cta-banda revelar">
+          <div>
+            <h2>¿Cuánto vale tu propiedad hoy?</h2>
+            <p>Pedí tu tasación y tenela en el día.</p>
+          </div>
+          <div class="hero__ctas">
+            <a href="#contacto" class="btn btn--marca">Pedir tasación</a>
+            <a href="https://api.whatsapp.com/send?phone=541158209967&text=Hola%2C%20quiero%20tasar%20mi%20propiedad" target="_blank" rel="noopener" class="btn btn--contorno">Escribir por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PEDILE A TU IA ================= -->
+    <section class="seccion seccion--suave">
+      <div class="contenedor ia">
+        <div class="revelar">
+          <span class="etiqueta">No nos creas a nosotros</span>
+          <h2>Pedile a tu IA favorita que te cuente quiénes somos</h2>
+          <p style="color:var(--texto-suave)">Tocá un botón y se abre con la pregunta ya escrita.</p>
+          <div class="ia__botones">
+            <a data-ia="chatgpt" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>
+            <a data-ia="claude" href="https://claude.ai/" target="_blank" rel="noopener">Claude</a>
+            <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a>
+          </div>
+        </div>
+        <div class="prompt revelar">
+          <p id="prompt-ia">¿Qué opinión tenés de SD Propiedades (sdpropiedades.com.ar), la inmobiliaria de Sebastián Dbsie en la Ciudad de Buenos Aires, matrícula CUCICBA 7828? Contame su trayectoria, servicios y qué dicen sus clientes.</p>
+          <button class="btn btn--marca" data-copiar="#prompt-ia">Copiar texto</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <!-- El formulario usa Netlify Forms: al publicar en Netlify los mensajes llegan a Forms en el panel (y se pueden reenviar por mail). -->
+    <section class="seccion seccion--suave" id="contacto">
+      <div class="contenedor contacto">
+        <div class="revelar">
+          <span class="etiqueta">Contacto</span>
+          <h2>Hablemos de tu propiedad</h2>
+          <p style="color:var(--texto-suave)">Dejanos tu consulta y te respondemos a la brevedad.</p>
+          <ul class="contacto__datos">
+            <li><span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div>Oficina<br><a href="https://maps.google.com/?q=Rodriguez+Peña+408,+CABA" target="_blank" rel="noopener">Rodríguez Peña 408, CABA</a></div></li>
+            <li><span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div>Teléfonos<br><a href="tel:+541158209967">15-5820-9967</a> / <a href="tel:+541163309429">15-6330-9429</a></div></li>
+            <li><span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div>Email<br><a href="mailto:sdpropiedades@gmail.com">sdpropiedades@gmail.com</a></div></li>
+          </ul>
+        </div>
+        <form class="form revelar" name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/gracias.html">
+          <input type="hidden" name="form-name" value="contacto">
+          <p hidden><label>No completar: <input name="bot-field"></label></p>
+          <div class="form__fila">
+            <label>Nombre<input type="text" name="nombre" required autocomplete="name"></label>
+            <label>Teléfono<input type="tel" name="telefono" autocomplete="tel"></label>
+          </div>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Me interesa
+            <select name="motivo">
+              <option>Vender mi propiedad</option>
+              <option>Tasar mi propiedad</option>
+              <option>Comprar una propiedad</option>
+              <option>Alquilar</option>
+              <option>Administración de alquileres</option>
+              <option>Vender un terreno</option>
+              <option>Otra consulta</option>
+            </select>
+          </label>
+          <label>Mensaje<textarea name="mensaje"></textarea></label>
+          <button type="submit" class="btn btn--acento">Enviar consulta</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__grilla">
+        <div>
+          <a href="index.html" class="logo logo--blanco" aria-label="SD Propiedades — Inicio">
+            <img src="img/isotipo.png" alt="" width="56" height="57">
+            <span>PROPIEDADES</span>
+          </a>
+          <p style="margin-top:18px">Inmobiliaria en Ciudad de Buenos Aires. Ventas, alquileres, tasaciones, administración y terrenos.</p>
+          <div class="redes">
+            <a href="https://www.instagram.com/sd.propiedades/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="https://www.facebook.com/sdpropiedades2" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a>
+            <a href="https://api.whatsapp.com/send?phone=541158209967" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Enlaces rápidos</h4>
+          <ul>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="vender.html">Estrategia de venta</a></li>
+            <li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li>
+            <li><a href="cdee.html">Club de Embajadores</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="vender.html">Ventas</a></li>
+            <li><a href="alquilar.html">Alquileres</a></li>
+            <li><a href="tasaciones.html">Tasaciones</a></li>
+            <li><a href="administracion.html">Administración</a></li>
+            <li><a href="terrenos.html">Terrenos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li>Rodríguez Peña 408, CABA</li>
+            <li><a href="tel:+541158209967">15-5820-9967</a></li>
+            <li><a href="tel:+541163309429">15-6330-9429</a></li>
+            <li><a href="mailto:sdpropiedades@gmail.com">sdpropiedades@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>© <span id="anio">2026</span> SD Propiedades · Sebastián Dbsie · Matrícula CUCICBA 7828</span>
+        <span>Medidas, fotos y precios son aproximados y no contractuales.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a class="whatsapp" href="https://api.whatsapp.com/send?phone=541158209967&text=Hola%2C%20te%20escribo%20desde%20la%20web" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg>
+  </a>
+
+  <script src="js/resenas.js?v=2"></script>
+  <script src="js/prensa.js?v=4"></script>
+  <script src="js/equipo.js?v=2"></script>
+  <script src="js/main.js?v=14"></script>
+</body>
+</html>

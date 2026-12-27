@@ -1,0 +1,7 @@
+# Links viejos de la Wix -> paginas nuevas (301 = redireccion permanente)
+/estrategia-de-venta   /vender      301
+/services-2            /terrenos    301
+/about-4               /nosotros    301
+/contacto              /            301
+/blog                  /            301
+/post/*                /            301
